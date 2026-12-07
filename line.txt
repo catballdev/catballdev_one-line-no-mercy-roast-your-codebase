@@ -1,0 +1,1 @@
+Our CI suite hits 94% coverage in 1.2s because an autouse=True fixture in conftest.py mocks Postgres, Redis, and Stripe, turning 400 green tests into an indentation check.
